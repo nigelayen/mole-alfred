@@ -9,7 +9,7 @@ An [Alfred](https://www.alfredapp.com/) workflow that puts [Mole](https://github
 
 ## Install
 
-1. Download `Mole.alfredworkflow` from the [latest release](https://github.com/nigelayen/MoleAlfred/releases/latest).
+1. Download `Mole.alfredworkflow` from the [latest release](https://github.com/nigelayen/mole-alfred/releases/latest).
 2. Double-click it and click **Import** in Alfred.
 
 The workflow looks for `mo` at `/opt/homebrew/bin/mo`, then `/usr/local/bin/mo`. If yours lives elsewhere, set **mo path** in the workflow's configuration.
