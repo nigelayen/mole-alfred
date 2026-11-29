@@ -20,9 +20,9 @@ objs = [
 ]
 link = lambda dst, out=None: dict({"destinationuid": dst, "modifiers": 0, "modifiersubtext": "", "vitoclose": False}, **({"sourceoutputuid": out} if out else {}))
 plist = {
- "bundleid": "fit.mole.alfred", "category": "Tools", "createdby": "", "name": "Mole",
+ "bundleid": "fit.mole.alfred", "category": "Tools", "createdby": "Nigel Ayen", "name": "Mole",
  "description": "Alfred front-end for Mole (mo): clean, uninstall, optimize, analyze, status",
- "webaddress": "https://github.com/tw93/Mole", "version": "1.0.0", "readme": open(os.path.join(src, "README.md")).read(),
+ "webaddress": "https://github.com/tw93/Mole", "version": "1.0.1", "readme": open(os.path.join(src, "README.md")).read(),
  "objects": objs,
  "connections": {sf: [link(cond)], cond: [link(reveal, c_reveal), link(openf, c_open), link(term)]},
  "uidata": {sf: {"xpos": 40, "ypos": 160}, cond: {"xpos": 260, "ypos": 180}, term: {"xpos": 420, "ypos": 300},
