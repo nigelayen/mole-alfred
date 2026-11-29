@@ -1,10 +1,10 @@
 # Mole for Alfred
 
-An [Alfred 5](https://www.alfredapp.com/) workflow that puts [Mole](https://github.com/tw93/Mole) (`mo`) one keystroke away. Clean, uninstall, optimize, analyze and monitor your Mac without leaving Alfred.
+An [Alfred](https://www.alfredapp.com/) workflow that puts [Mole](https://github.com/tw93/Mole) (`mo`) one keystroke away. Clean, uninstall, optimize, analyze and monitor your Mac without leaving Alfred.
 
 ## Requirements
 
-- macOS with [Alfred 5](https://www.alfredapp.com/) and the Powerpack
+- macOS with [Alfred](https://www.alfredapp.com/) and the Powerpack
 - [Mole](https://github.com/tw93/Mole) installed (`mo` on your `PATH`)
 
 ## Install
